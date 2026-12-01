@@ -33,7 +33,7 @@ python sph_mars_flyby_impact.py
 - CuPy is optional and only worthwhile for large particle counts.
 - The Week 5 script holds one setting (15 particles, mass 10–11, attractive). Edit the mass range or `G` to try the other cases.
 
-**Moon impact (Weeks 9–10):** open the HTML file in a browser, choose a scenario (Canup or Mars-sized impactor), and click **Run impact**. No installation needed.
+**Moon impact (Weeks 9–10):** open the HTML file in a browser then choose a scenario (Canup or Mars-sized impactor), and click **Run impact**. No installation needed.
 
 ## Limitations
 
