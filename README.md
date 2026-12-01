@@ -37,9 +37,9 @@ python sph_mars_flyby_impact.py
 
 ## Limitations
 
-- All simulations are 2D.
-- Weeks 6–8 use **one particle per body**, so they model orbits and merging, not interiors, debris or Moon formation.
-- Weeks 9–10 are toy models with simplified equations of state and far fewer particles than Canup's 300,000. Expect the right sequence of events, not the paper's numbers.
+All simulations are conducted in 2D.
+Weeks 6–8 consider a single particle per body, focusing on orbital motion and merging rather than internal structure, debris formation, or Moon formation.
+Weeks 9–10 use simplified toy models with basic equations of state and significantly fewer particles than Canup’s 300,000-particle simulation. The focus is on reproducing the correct sequence of events rather than matching the exact numerical results.
 
 ## References
 
